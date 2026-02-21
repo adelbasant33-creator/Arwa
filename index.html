@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إختبار قبعة التنسيق 🪄</title>
+    <style>
+        /* التنسيق اللوني: أبيض، أسود، ورمادي */
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background-color: #121212; /* أسود فحمي للخلفية */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            text-align: center; 
+            color: #ffffff; 
+        }
+        
+        .container { 
+            background: #ffffff; /* أبيض ناصع للحاوية لسهولة القراءة */
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+            width: 90%; 
+            max-width: 450px; 
+            display: none; 
+            color: #1a1a1a; /* نص أسود داكن داخل الأبيض */
+            border: 2px solid #808080; /* إطار رمادي */
+        }
+        
+        #password-screen { display: block; }
+        
+        h2 { color: #000000; margin-bottom: 20px; }
+        
+        input { 
+            padding: 12px; 
+            margin: 10px 0; 
+            width: 80%; 
+            border: 2px solid #333; 
+            border-radius: 5px; 
+            text-align: center; 
+            font-size: 16px; 
+            background: #f0f0f0; /* رمادي فاتح جداً للمدخلات */
+            color: #000; 
+        }
+        
+        button { 
+            background-color: #000000; /* أزرار سوداء */
+            color: #ffffff; 
+            border: none; 
+            padding: 12px 25px; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            font-size: 16px; 
+            margin-top: 10px; 
+            font-weight: bold;
+            transition: 0.3s; 
+        }
+        
+        button:hover { 
+            background-color: #444444; /* رمادي غامق عند اللمس */
+        }
+        
+        .magic-btn { 
+            font-size: 80px; 
+            background: none; 
+            border: none; 
+            cursor: pointer; 
+            animation: glow 2s infinite; 
+        }
+        
+        @keyframes glow { 
+            0%, 100% { filter: drop-shadow(0 0 5px #808080); } 
+            50% { filter: drop-shadow(0 0 20px #000); transform: scale(1.05); } 
+        }
+        
+        .message-text { 
+            font-size: 17px; 
+            color: #2c2c2c; 
+            line-height: 1.8; 
+            margin-bottom: 20px; 
+            text-align: justify; 
+            font-weight: 500; 
+        }
+        
+        video, audio { 
+            width: 100%; 
+            border-radius: 10px; 
+            outline: none; 
+            margin-top: 10px; 
+            border: 1px solid #333; 
+        }
+        
+        video { background-color: #000; max-height: 250px; }
+        
+        .quote-text { 
+            font-size: 18px; 
+            font-weight: bold; 
+            color: #000000; 
+            margin: 20px 0; 
+            direction: rtl; 
+            line-height: 1.6; 
+            display: none; 
+            padding: 10px;
+            background: #e0e0e0; /* خلفية رمادية للنص النهائي */
+            border-right: 5px solid #000;
+        }
+        
+        #myAudio { display: none; }
+    </style>
+</head>
+<body>
+
+    <div id="password-screen" class="container">
+        <h2>Enter Password 🦉</h2>
+        <input type="password" id="passInput" placeholder="اكتبي كلمة السر هنا...">
+        <br>
+        <button onclick="checkPassword()">Unlock 🪄</button>
+        <p id="error-msg" style="color:#d93025; display:none; font-weight:bold;">كلمة السر غلط، حاولي تاني!</p>
+    </div>
+
+    <div id="rose-screen" class="container">
+        <h2 style="font-size: 20px;">جاهزة لاختبار قبعة التنسيق؟ <br> دوسي هنا وشوفي اختارتلك ايه</h2>
+        <button class="magic-btn" onclick="showScreen('message-screen')">🪄🧙‍♀️</button>
+    </div>
+
+    <div id="message-screen" class="container">
+        <div class="message-text">
+            <p>أكيد عرفتيني بدون مقدمات كتير ما الحبيب مش بيتوه عن حبييه برضو حتى لو حصل ايه، ربنا يعلم الدنيا عندي مالها وأنا حصلي ايه، وده مش ذنبك ابدا أنا اللي مقولتش ولا اتكلمت لكن اعرفي أني مش قاصدة ولا بكيفي ابعد عنك واسيبك في اكتر وقت صعب عندك</p>
+            <p>الكلام سهل اكيد بس أنتِ عارفة أفعالي عُمرها ما تطلع مني كده خاصة معاكي عايزاكي تركني أروى المثقفة اللي بتفكر في كل حاجة اللي بتقيم كل حاجة ع اساس معين وتفكري بأروى صاحبتي وعشرة عُمري اللي عُمر ما الاقي ليها بديل أنتِ ولا أي واحدة منكم أصحابي اللي كُنت بتدفى بوجودهم ومحاوطين بعض دايما البُعد ده قتال والله وأنا مش قادرة عليه حتى لو عندك أصبح بدائل والدنيا بتعدي بس فكري كده مش مشتقالي؟ 😔</p>
+            <p>الموضوع صعب خاصة عندك بتفكري وتحسبي وتشيلي ده وده بس أنا مش هقدر يكون في خط في التعامل بينا بعد كل ده!</p>
+            <p style="text-align:center; font-weight:bold; border-top: 1px solid #ccc; pt-10;">رمضان كريم يعم المُفكر والفيلسوف والقبعة للأسف اخترتلك سليزرين فخليك شريف زي عمك سناب وعدي الموضوع وأتمنى تقبلي ده بجد بدون كلام مجاملة أو أي حاجة تانية لو موافقتيش ومش عارفة برضو(وده مش هيحصل غصب عنك عادي) هحاول تاني برضو علشان اللي بينا يستاهل":))</p>
+        </div>
+        <button onclick="showScreen('media-screen')">التالي 🎀</button>
+    </div>
+
+    <div id="media-screen" class="container">
+        <video id="myVideo" controls playsinline>
+            <source src="https://files.catbox.moe/ryy93x.mp4" type="video/mp4">
+        </video>
+        
+        <div id="myText" class="quote-text">
+            <p>"الصحاب بجد مهما الأيام والظروف فرقتهم، ذكرياتهم الحلوة بتبقى أقوى من أي زعل.. بيبعدوا فترة، والسكة ممكن تبعدنا وتتوهنا،  بس لينا بوصلة في قلوب بعض.. مهما طال البعد، بنعرف سكة الرجوع."</p>
+        </div>
+        
+        <audio id="myAudio" controls>
+            <source src="https://files.catbox.moe/6ji1t0.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script>
+        function unlockMedia() {
+            const video = document.getElementById('myVideo');
+            const audio = document.getElementById('myAudio');
+            video.play().then(() => { video.pause(); }).catch(e => {});
+            audio.play().then(() => { audio.pause(); }).catch(e => {});
+        }
+
+        function checkPassword() {
+            var pass = document.getElementById('passInput').value.trim();
+            // كلمة السر المطلوبة: Always!
+            if(pass === 'Always!') {
+                unlockMedia();
+                document.getElementById('password-screen').style.display = 'none';
+                document.getElementById('rose-screen').style.display = 'block';
+            } else {
+                document.getElementById('error-msg').style.display = 'block';
+            }
+        }
+
+        function showScreen(screenId) {
+            document.getElementById('rose-screen').style.display = 'none';
+            document.getElementById('message-screen').style.display = 'none';
+            document.getElementById(screenId).style.display = 'block';
+            
+            if(screenId === 'media-screen') {
+                document.getElementById('myVideo').play();
+            }
+        }
+
+        document.getElementById('myVideo').onended = function() {
+            document.getElementById('myText').style.display = 'block';
+            // تأخير 3 ثوانٍ قبل تشغيل الأغنية
+            setTimeout(function() {
+                var audio = document.getElementById('myAudio');
+                audio.style.display = 'block';
+                audio.play();
+            }, 3000);
+        };
+    </script>
+</body>
+</html>
